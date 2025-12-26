@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFFFFF;
+  --base: #000000;
+  --line: #E5E5E5;
+  --subtle: #F5F5F5;
+}
+
+[data-theme='dark'] {
+  --bg: #0A0A0A;
+  --base: #EDEDED;
+  --line: #333333;
+  --subtle: #1F1F1F;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--base);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--line);
+}
+
+.cursor-circle {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 14px;
+  height: 14px;
+  background: var(--base);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 150ms var(--ease, cubic-bezier(0.2, 0.8, 0.2, 1));
+  z-index: 1000;
+  opacity: 0.8;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "id": "ui", "name": "UI设计资源", "summary": "组件、图标与模板集合", "url": "https://example.com/ui" },
+    { "id": "illustration", "name": "插画素材", "summary": "独特风格插画资源", "url": "https://example.com/illustration" },
+    { "id": "color", "name": "色彩搭配", "summary": "精心挑选的色彩方案", "url": "https://example.com/color" },
+    { "id": "font", "name": "字体资源", "summary": "高质量中英文字体集合", "url": "https://example.com/font" },
+    { "id": "texture", "name": "纹理与背景", "summary": "丰富纹理与背景图案", "url": "https://example.com/texture" },
+    { "id": "3d", "name": "3D资源", "summary": "高质量3D模型与场景", "url": "https://example.com/3d" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "slug": "sample-project",
+  "title": "Sample Project",
+  "category": "Brand Identity",
+  "year": "2024",
+  "thumbnail": "/works/placeholder.svg",
+  "hero": "/works/placeholder.svg",
+  "summary": "A sample project demonstrating minimal grid layout.",
+  "body": "This project showcases a grid-driven identity system and minimal motion."
+}
